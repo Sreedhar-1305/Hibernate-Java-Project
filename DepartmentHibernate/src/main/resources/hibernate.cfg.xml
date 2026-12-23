@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <!-- MySQL JDBC Driver -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+
+        <!-- Database Connection URL -->
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/Kodhibernate</property>
+
+        <!-- Database Credentials -->
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">YOUR_MYSQL_PASSWORD</property>
+
+        <!-- Automatically create or update database tables from entity classes -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Print generated SQL statements to the console -->
+        <property name="hibernate.show_sql">true</property>
+
+        <!-- Format printed SQL statements for better readability -->
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Register the Department entity class mapping -->
+        <mapping class="com.Kodnest.DepartmentHibernate.Department"/>
+    </session-factory>
+</hibernate-configuration>
